@@ -1,0 +1,46 @@
+:root {
+  --ink: #0b0d12;
+  --gold: #c8a563;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #07080c;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 50% 40%, #171a24 0%, #08090d 60%, #040407 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--gold);
+}
+
+#frame {
+  position: relative;
+  width: min(100vw, 177.7778vh);
+  height: min(56.25vw, 100vh);
+  box-shadow:
+    0 0 0 1px rgba(200, 165, 99, 0.16),
+    0 30px 90px rgba(0, 0, 0, 0.8),
+    0 0 160px rgba(90, 60, 20, 0.08);
+  background: #05060a;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: auto;
+  outline: none;
+  cursor: default;
+  touch-action: none;
+}
